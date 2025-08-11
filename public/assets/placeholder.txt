@@ -1,0 +1,15 @@
+Placeholder Images Required:
+
+Please replace these placeholder files with actual images:
+
+1. logo.png - BSG organization logo (recommended size: 300x100px)
+2. founder1.jpg - Photo of Ahmed Hassan (recommended size: 300x300px, square)
+3. founder2.jpg - Photo of Sara Mohamed (recommended size: 300x300px, square) 
+4. founder3.jpg - Photo of Omar Khaled (recommended size: 300x300px, square)
+5. partner1.png - TechCorp Solutions logo (recommended size: 200x100px)
+6. partner2.png - Engineering Institute logo (recommended size: 200x100px)
+7. partner3.png - Innovation Hub logo (recommended size: 200x100px)
+
+All images should be high quality and properly optimized for web use.
+The founder photos should be professional headshots with good lighting.
+Partner logos should have transparent backgrounds if possible.
