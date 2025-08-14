@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "TechCorp Solutions",
+    "logo_url": "/assets/partner1.png",
+    "website_url": "https://techcorp.example.com",
+    "order_index": 0
+  },
+  {
+    "id": 2,
+    "name": "Engineering Institute",
+    "logo_url": "/assets/partner2.png",
+    "website_url": "https://enginst.example.com",
+    "order_index": 1
+  },
+  {
+    "id": 3,
+    "name": "Innovation Hub",
+    "logo_url": "/assets/partner3.png",
+    "website_url": "https://innovhub.example.com",
+    "order_index": 2
+  },
+  {
+    "id": 4,
+    "name": "TechCorp Solutions",
+    "logo_url": "/assets/partner1.png",
+    "website_url": "https://techcorp.example.com",
+    "order_index": 0
+  },
+  {
+    "id": 5,
+    "name": "Engineering Institute",
+    "logo_url": "/assets/partner2.png",
+    "website_url": "https://enginst.example.com",
+    "order_index": 1
+  },
+  {
+    "id": 6,
+    "name": "Innovation Hub",
+    "logo_url": "/assets/partner3.png",
+    "website_url": "https://innovhub.example.com",
+    "order_index": 2
+  }
+]

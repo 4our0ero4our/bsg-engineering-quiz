@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Ahmed Hassan",
+    "photo_url": "/assets/founder1.jpg",
+    "role": "Founder & CEO",
+    "bio": "Computer Engineering student passionate about helping fellow engineering students excel in their studies.",
+    "order_index": 0
+  },
+  {
+    "id": 2,
+    "name": "Sara Mohamed",
+    "photo_url": "/assets/founder2.jpg",
+    "role": "Co-Founder & Academic Director",
+    "bio": "Electrical Engineering student specializing in curriculum development and student mentorship.",
+    "order_index": 1
+  },
+  {
+    "id": 3,
+    "name": "Omar Khaled",
+    "photo_url": "/assets/founder3.jpg",
+    "role": "Co-Founder & Technology Lead",
+    "bio": "Software Engineering student focused on building educational technology solutions.",
+    "order_index": 2
+  },
+  {
+    "id": 4,
+    "name": "Ahmed Hassan",
+    "photo_url": "/assets/founder1.jpg",
+    "role": "Founder & CEO",
+    "bio": "Computer Engineering student passionate about helping fellow engineering students excel in their studies.",
+    "order_index": 0
+  },
+  {
+    "id": 5,
+    "name": "Sara Mohamed",
+    "photo_url": "/assets/founder2.jpg",
+    "role": "Co-Founder & Academic Director",
+    "bio": "Electrical Engineering student specializing in curriculum development and student mentorship.",
+    "order_index": 1
+  },
+  {
+    "id": 6,
+    "name": "Omar Khaled",
+    "photo_url": "/assets/founder3.jpg",
+    "role": "Co-Founder & Technology Lead",
+    "bio": "Software Engineering student focused on building educational technology solutions.",
+    "order_index": 2
+  }
+]

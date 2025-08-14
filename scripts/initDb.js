@@ -442,7 +442,7 @@ async function insertSampleData() {
       const questions = sampleQuestions[course] || [];
       for (const q of questions) {
         await runQuery(
-          "INSERT INTO questions (course, question_text, option_a, option_b, option_c, option_d, correct_answer, category) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+          "INSERT INTO questions (course, question_text, option_a, option_b, option_c, option_d, correct_answer, category, image_url) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
           [
             course,
             q.question,
@@ -452,6 +452,7 @@ async function insertSampleData() {
             q.options[3],
             q.correct,
             q.category,
+            null, // No image for sample questions
           ]
         );
       }

@@ -185,7 +185,16 @@ export default function AdminPage() {
             boxShadow: "0 2px 8px rgba(0,0,0,0.1)",
           }}
         >
-          <h1 style={{ color: "var(--primary-blue)" }}>Admin Dashboard</h1>
+          <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
+            <button
+              onClick={() => router.push("/")}
+              className="btn-secondary"
+              style={{ fontSize: "0.9rem", padding: "0.5rem 1rem" }}
+            >
+              ← Back to Home
+            </button>
+            <h1 style={{ color: "var(--primary-blue)" }}>Admin Dashboard</h1>
+          </div>
           <button onClick={handleLogout} className="btn-secondary">
             Logout
           </button>

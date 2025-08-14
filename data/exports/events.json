@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Engineering Quiz Championship 2024",
+    "description": "Annual inter-departmental engineering quiz competition covering all major engineering subjects.",
+    "event_date": "2024-03-15",
+    "created_at": "2025-08-11 06:58:23"
+  },
+  {
+    "id": 2,
+    "title": "Mathematics Workshop Series",
+    "description": "Intensive workshop series covering advanced calculus and differential equations for engineering students.",
+    "event_date": "2024-02-20",
+    "created_at": "2025-08-11 06:58:23"
+  },
+  {
+    "id": 3,
+    "title": "Engineering Quiz Championship 2024",
+    "description": "Annual inter-departmental engineering quiz competition covering all major engineering subjects.",
+    "event_date": "2024-03-15",
+    "created_at": "2025-08-14 20:11:03"
+  },
+  {
+    "id": 4,
+    "title": "Mathematics Workshop Series",
+    "description": "Intensive workshop series covering advanced calculus and differential equations for engineering students.",
+    "event_date": "2024-02-20",
+    "created_at": "2025-08-14 20:11:03"
+  }
+]

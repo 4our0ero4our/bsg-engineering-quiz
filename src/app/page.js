@@ -10,16 +10,18 @@ import Footer from "../components/Footer";
 
 export default function Home() {
   return (
-    <>
+    <div className="min-h-screen">
       <Header />
-      <Hero />
-      <About />
-      <Founders />
-      <Events />
-      <Reviews />
-      <Partners />
-      <Contact />
+      <main>
+        <Hero />
+        <About />
+        <Founders />
+        <Events />
+        <Reviews />
+        <Partners />
+        <Contact />
+      </main>
       <Footer />
-    </>
+    </div>
   );
 }

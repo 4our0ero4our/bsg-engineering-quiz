@@ -6,7 +6,9 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "db:view": "node scripts/viewDb.js",
+    "db:init": "node scripts/initDb.js"
   },
   "dependencies": {
     "react": "19.1.0",

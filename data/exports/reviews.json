@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "reviewer_name": "Fatima Al-Zahra",
+    "review_text": "The tutoring sessions helped me tremendously in understanding complex thermodynamics concepts. Highly recommended!",
+    "rating": 5,
+    "created_at": "2025-08-11 06:58:23"
+  },
+  {
+    "id": 2,
+    "reviewer_name": "Karim Ibrahim",
+    "review_text": "Excellent organization and very knowledgeable tutors. The quiz competitions are both fun and educational.",
+    "rating": 5,
+    "created_at": "2025-08-11 06:58:23"
+  },
+  {
+    "id": 3,
+    "reviewer_name": "Layla Mansour",
+    "review_text": "Thanks to BSG, I improved my grades significantly in fluid mechanics. The teaching methods are very effective.",
+    "rating": 5,
+    "created_at": "2025-08-11 06:58:23"
+  },
+  {
+    "id": 4,
+    "reviewer_name": "Fatima Al-Zahra",
+    "review_text": "The tutoring sessions helped me tremendously in understanding complex thermodynamics concepts. Highly recommended!",
+    "rating": 5,
+    "created_at": "2025-08-14 20:11:03"
+  },
+  {
+    "id": 5,
+    "reviewer_name": "Karim Ibrahim",
+    "review_text": "Excellent organization and very knowledgeable tutors. The quiz competitions are both fun and educational.",
+    "rating": 5,
+    "created_at": "2025-08-14 20:11:03"
+  },
+  {
+    "id": 6,
+    "reviewer_name": "Layla Mansour",
+    "review_text": "Thanks to BSG, I improved my grades significantly in fluid mechanics. The teaching methods are very effective.",
+    "rating": 5,
+    "created_at": "2025-08-14 20:11:03"
+  }
+]

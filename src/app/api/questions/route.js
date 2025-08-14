@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
-import { getData, runQuery } from "../../../../lib/database";
+import db from "../../../../lib/database";
+const { getData, runQuery } = db;
 
 export async function GET(request) {
   try {
@@ -42,6 +43,7 @@ export async function POST(request) {
       option_d,
       correct_answer,
       category,
+      image_url,
     } = await request.json();
 
     if (
@@ -60,7 +62,7 @@ export async function POST(request) {
     }
 
     const result = await runQuery(
-      "INSERT INTO questions (course, question_text, option_a, option_b, option_c, option_d, correct_answer, category) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+      "INSERT INTO questions (course, question_text, option_a, option_b, option_c, option_d, correct_answer, category, image_url) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
       [
         course,
         question_text,
@@ -70,6 +72,7 @@ export async function POST(request) {
         option_d,
         correct_answer,
         category || "theory",
+        image_url || null,
       ]
     );
 
@@ -81,7 +84,10 @@ export async function POST(request) {
   } catch (error) {
     console.error("Error adding question:", error);
     return NextResponse.json(
-      { error: "Failed to add question" },
+      {
+        error: "Failed to add question",
+        details: String(error && error.message ? error.message : error),
+      },
       { status: 500 }
     );
   }

@@ -1,11 +1,12 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { useSearchParams } from "next/navigation";
+import { useSearchParams, useRouter } from "next/navigation";
 import Link from "next/link";
 
 export default function RegisterPage() {
   const searchParams = useSearchParams();
+  const router = useRouter();
   const eventId = searchParams.get("eventId");
 
   const [event, setEvent] = useState(null);

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "session_name": "quiz_1755201753045_wog4xr694",
+    "current_course": "Mathematics",
+    "answered_questions": "[]",
+    "is_finalist_mode": 0,
+    "created_at": "2025-08-14 20:03:12",
+    "clicked_questions": "[{\"id\":3,\"clickedAt\":\"2025-08-14T20:03:15.200Z\"}]"
+  },
+  {
+    "id": 2,
+    "session_name": "quiz_1755201806251_k7b3fblxo",
+    "current_course": "Applied Electricity",
+    "answered_questions": "[{\"id\":5,\"selectedAnswer\":\"B\",\"isCorrect\":false,\"isTimeout\":false},{\"id\":1,\"selectedAnswer\":\"A\",\"isCorrect\":true,\"isTimeout\":false},{\"id\":29,\"selectedAnswer\":null,\"isCorrect\":false,\"isTimeout\":true},{\"id\":29,\"selectedAnswer\":null,\"isCorrect\":false,\"isTimeout\":true}]",
+    "is_finalist_mode": 0,
+    "created_at": "2025-08-14 20:03:31",
+    "clicked_questions": "[{\"id\":5,\"clickedAt\":\"2025-08-14T20:03:47.755Z\"},{\"id\":1,\"clickedAt\":\"2025-08-14T20:04:10.607Z\"},{\"id\":29,\"clickedAt\":\"2025-08-14T20:04:25.275Z\"}]"
+  },
+  {
+    "id": 3,
+    "session_name": "quiz_1755201913194_kzadzwqb3",
+    "current_course": "Mathematics",
+    "answered_questions": "[]",
+    "is_finalist_mode": 0,
+    "created_at": "2025-08-14 20:05:17",
+    "clicked_questions": "[{\"id\":5,\"clickedAt\":\"2025-08-14T20:06:11.891Z\"}]"
+  },
+  {
+    "id": 4,
+    "session_name": "quiz_1755202094038_j724lbyaw",
+    "current_course": null,
+    "answered_questions": "[]",
+    "is_finalist_mode": 0,
+    "created_at": "2025-08-14 20:08:24",
+    "clicked_questions": "[]"
+  }
+]
